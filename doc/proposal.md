@@ -1,15 +1,15 @@
 # PraySkyine Project Proposal
 
 ## Project Description
-praySkyline is a website designed to support the Pray Skyline ministry by providing users prayer prompts for the people in surrounding areas of each stop along the Honolulu Skyline light metro route.
+PraySkyline is a website designed to support the Pray Skyline ministry by providing participants prayer prompts for the people in surrounding areas of each stop along the Honolulu Skyline light metro route.
 
 ## Project Inspiration
 "First of all, then, I urge that supplications, prayers, intercessions, and thanksgivings be made for all people," (1 Timothy 2:1)  
 
-praySkyline is developed in response to the start of Pray Skyline. The idea of a website is inspired by websites of other transit prayer ministries such as prayYamanote and Pray Osaka Loop. We plan to use these and other Christian prayer web apps as inspiration during the design process of praySkyline.
+PraySkyline is developed in response to the start of Pray Skyline. The idea of a website is inspired by websites of other transit prayer ministries such as prayYamanote and Pray Osaka Loop. We plan to use these and other Christian prayer web apps as inspiration during the design process of praySkyline.
 
 ## Goals
-- Enable new Pray Skyline participants to easily jump into prayer on the rail.
+- Enable new Pray Skyline participants to easily jump into prayer.
 - Grow intercession to Jesus Christ on behalf of Oahu.
 - Increase awareness of Oahu's needs among the local and global church.
 
@@ -28,12 +28,24 @@ This website works ok on desktop but looks like it was made for mobile.
 
 ## Proposed Work
 
-### Users
-#### End Users
-We expect end users to primarily be participants of Pray Skyline events. However, we also expect end users to include Christian residents and visitors outside of Pray Skyline events.
-#### Content Administrators
-Content Administrators will be responsible for editing or updating content for the end users.
-#### System Administrators
+## Users
+### Pray Skyline participants
+We expect end users to primarily be participants of Pray Skyline corporate prayer events. Participants carrying an Internet-connected smartphone, tablet, or laptop should be able to access and interact with the web app.
+
+Pray Skyline participants should be able to:
+- easily read the website content. 
+- easily and quickly navigate to any station's section.
+- understand how to navigate the website.
+
+### Other users
+Other use contexts may include:
+- commuters riding the rail outside of Pray Skyline events
+- visitors riding the rail
+
+## Roles
+### Content Administrators
+Content Administrators will be responsible for editing or updating content for end users.
+### System Administrators
 System Administrators will be responsible for securing, deploying, and maintaining the website.
 
 ### Scope
@@ -61,5 +73,6 @@ System Administrators will be responsible for securing, deploying, and maintaini
 ## Phases and Milestones
 
 1. Collect information for praySkyline prayer guide.
-2. Write prayer guide.
-3. Create website.
+2. Draft and revise prayer guide.
+3. Put the prayer guide online on a simple webpage.
+4. Design the front-end.

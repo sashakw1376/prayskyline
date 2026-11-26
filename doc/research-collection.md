@@ -29,4 +29,27 @@
 - Oahu Sugar Company smokestack at YMCA Leeward
 
 ## Halaulani
-- Leeward Community College
+- Leeward Community College has [6000+ students](https://www.leeward.hawaii.edu/wp-content/uploads/2025/01/leefastfacts_fall2024_2.pdf)
+
+## Waiawa
+
+## Kalauao
+- Pearlridge is Hawaii's 2nd largest shopping center and its largest enclosed shopping center.
+
+## Halawa
+- Aloha Stadium former hosted concerts, pro bowls, graduation ceremonies
+- New Aloha Stadium complex to be constructed
+- Aloha Stadium swap meet
+- Nearby is Pearl Harbor Memorial, [visited by 1.2 million every year](https://www.nps.gov/perl/)
+
+## Makalapa
+- 107,000 military service members, families, and civilians as of 2022?
+
+## Lelepaua
+- According to the [state](https://airports.hawaii.gov/hnl/airport-info/), approximately 15,000 people work at the airport every day, and sees 21 million passengers each year.
+
+## Ahua
+- First bus stop for A and U lines to UH Manoa
+
+## Kahauiki
+- [Kahauiki Village](https://www.ihshawaii.org/kahauiki) is a low-income housing community for formerly homeless households.
