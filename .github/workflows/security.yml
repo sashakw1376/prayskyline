@@ -20,9 +20,10 @@ jobs:
         with:
           node-version: 'lts/*'
       - name: Install dependencies
-        run: npm ci
+        # Specify directory with package.json and package-lock.json
+        run: npm --prefix ./docs ci
       - name: Run npm audit
-        run: npm audit --audit-level=high --json > npm-audit-report.json\
+        run: npm audit --prefix ./docs --audit-level=high --json > npm-audit-report.json\
       - name: Upload npm audit report
         # Run even if npm audit reports failure, but not cancelled
         # https://docs.github.com/en/actions/reference/workflows-and-actions/expressions#status-check-functions
