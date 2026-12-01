@@ -7,7 +7,7 @@ The airport is a gateway to Hawaiʻi, welcoming visitors, reconnecting families,
 
 ## Pray for:
 - Airport employees, travelers, hospitality workers, and everyone arriving in or departing from Hawaiʻi.
-- Ask God to bless those who work at the airport and the thousands of people who pass through each day.
+- Ask God to bless the 15,000 workers and the thousands of people who pass through each day.  
 - Workers to be filled with patience, kindness, & compassion, even during stressful moments.
 - May visitors experience the spirit of aloha through the people they meet. As they take in the beauty of our island home, may they be drawn to the Creator.
 
