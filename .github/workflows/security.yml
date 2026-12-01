@@ -1,0 +1,69 @@
+# Security scanning workflow primarily from
+# https://medium.com/@umashankarak/adding-security-scanning-to-github-actions-in-15-minutes-6b453ad2453d
+
+name: Security Scanning
+on:
+  push:
+    branches: [main, dev]
+  pull_request:
+    branches: [main, dev]
+jobs:
+  # Scans for dependency vulnerabilities
+  # If high or critical vulnerability identified, fail job
+  # Upload npm audit results as artifact called npm-audit-report.json
+  dependency-scan:
+    name: Dependency Vulnerability Scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 'lts/*'
+      - name: Install dependencies
+        run: npm ci
+      - name: Run npm audit
+        run: npm audit --audit-level=high --json > npm-audit-report.json\
+      - name: Upload npm audit report
+        # Run even if npm audit reports failure, but not cancelled
+        # https://docs.github.com/en/actions/reference/workflows-and-actions/expressions#status-check-functions
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: npm-audit-report
+          path: npm-audit-report.json
+          retention-days: 7
+  
+  # Scans for secrets using Gitleaks
+  secret-scan:
+    name: Secret Scanning
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0  # full history, not just the latest commit
+      - name: Run Gitleaks
+        uses: gitleaks/gitleaks-action@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # Perform static analysis using CodeQL
+  code-scan:
+    name: Static Analysis (CodeQL)
+    runs-on: ubuntu-latest
+    permissions:
+      security-events: write
+      contents: read
+    strategy:
+      matrix:
+        language: ['javascript-typescript'] 
+    steps:
+      - uses: actions/checkout@v7
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+          # Use build-mode: autobuild under init
+          # https://github.com/github/codeql-action/blob/main/README.md
+          build-mode: autobuild
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@v4
