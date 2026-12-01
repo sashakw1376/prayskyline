@@ -63,8 +63,8 @@ jobs:
         uses: github/codeql-action/init@v4
         with:
           languages: ${{ matrix.language }}
-          # Use build-mode: autobuild under init
-          # https://github.com/github/codeql-action/blob/main/README.md
-          build-mode: autobuild
+          # JavaScript/TypeScript does not support the autobuild build mode. 
+          # Please try using one of the following build modes instead: none.
+          build-mode: none
       - name: Perform CodeQL Analysis
         uses: github/codeql-action/analyze@v4
