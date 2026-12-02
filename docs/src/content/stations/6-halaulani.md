@@ -11,6 +11,6 @@ This area is connected to learning, new beginnings, and opportunities for people
 - College ministries such as Every Nation Campus (ENC).
 - The 1,000+ workers that are planning, maintaining, and constructing Skyline.
 
-*“For I know the plans I have for you,” declares the LORD, “plans to prosper you and not to harm you, plans to give you hope and a future.” Jeremiah 29:11*
+*“For I know the plans I have for you,” declares the LORD, “plans to prosper you and not to harm you, plans to give you hope and a future.” Jeremiah 29.11*
 
 ---

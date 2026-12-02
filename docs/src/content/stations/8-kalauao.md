@@ -10,9 +10,9 @@ The Pearlridge area brings together the neighborhoods of ʻAiea, Waimalu, and Pe
 - Local businesses, including Sumida Farms, vendors at the Pearlridge Farmers’ Market, coffee shops, Egan’s, and locally owned stores and restaurants throughout the area. Pray for welcoming places where people can gather for Bible studies, prayer, and fellowship.
 - Relationships and partnerships among local businesses to strengthen, provide for their needs, and help them sustain their businesses while continuing to serve and support the community.
 - Patients and healthcare workers at Pali Momi Hospital and Mary Savio. Pray that those who know you will interact with compassion and care. 
-- Schools: Aiea Elementary, Pearlridge Elementary, Gus Webling Elementary, Waimalu Elementary, Aiea Intermediate, Aiea High School, Our Savior Lutheran, St Elizabeth. 
+- Schools: Aiea Elementary, Pearlridge Elementary, Gus Webling Elementary, Waimalu Elementary, Aiea Intermediate, Aiea High School, Our Savior Lutheran, St Elizabeth 
 
 
-*“Come to me, all you who are weary and burdened and I will give you rest.” Matthew 11:28*
+*“Come to me, all you who are weary and burdened and I will give you rest.” Matthew 11.28*
 
 ---

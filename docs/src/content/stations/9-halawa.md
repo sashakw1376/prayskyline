@@ -10,6 +10,6 @@ Hālawa sits at the crossroads of neighborhoods, recreation, transportation, and
 - The 400 vendors and thousands of visitors at the Aloha Stadium Swap Meet.  May God provide for local vendors and create opportunities for meaningful connections.   
 - Churches in the Halawa, Aiea and Salt Lake areas to be centered on the gospel and to be bold in sharing Jesus throughout their communities.
 
-*“And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near.” Hebrews 10:24-25*
+*“And let us consider how to stir up one another to love and good works, not neglecting to meet together, as is the habit of some, but encouraging one another, and all the more as you see the Day drawing near.” Hebrews 10.24-25*
 
 ---

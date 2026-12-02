@@ -12,6 +12,6 @@ The West Loch area connects nearby residential neighborhoods with the wider comm
 - New Hope Leeward’s fundraising walk for Zoe Japan. 
 - Churches: Pearlside Ewa, Waipahu Community Christian Church, New Hope Leeward
 
-*“He makes me lie down in green pastures, he leads me beside quiet waters, He refreshes my soul. He guides me along the right paths for his name's sake.” Psalm 23:2-3*
+*“He makes me lie down in green pastures, he leads me beside quiet waters, He refreshes my soul. He guides me along the right paths for his name's sake.” Psalm 23.2-3*
 
 ---
