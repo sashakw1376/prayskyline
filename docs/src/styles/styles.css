@@ -1,14 +1,19 @@
+/* Import Shanti font */
+@import url('https://fonts.googleapis.com/css2?family=Shanti&display=swap');
+
 body {
   padding: 0 20px;
 }
 
 html {
   font-size: 24px;
-  font-family: 'Helvitca';
+  font-family: "Shanti", Roboto, sans-serif;
   line-height: 1.5;
 }
 
-.verse {
+/* Style * in Markdown for Scripture */
+em {
+  display: block;
   text-align: center;
   font-style: italic;
   margin: 1rem auto;
@@ -16,6 +21,13 @@ html {
 
 h1 {
   text-align: center;
+}
+
+/* Style images to resize appropriately 
+and not impact the sizing or margins of other elements */
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 .navbar { /*https://www.peterlunch.com/blog/creating-a-simple-sticky-navbar-with-css-and-html */
@@ -31,7 +43,6 @@ h1 {
   color: white;
   padding: 20px;
   font-size: 32px;
-  font-family: 'Helvitca';
   border: none;
 }
 

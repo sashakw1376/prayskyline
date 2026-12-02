@@ -13,6 +13,6 @@ The Pearlridge area brings together the neighborhoods of ʻAiea, Waimalu, and Pe
 - Schools: Aiea Elementary, Pearlridge Elementary, Gus Webling Elementary, Waimalu Elementary, Aiea Intermediate, Aiea High School, Our Savior Lutheran, St Elizabeth. 
 
 
-<p class="verse">“Come to me, all you who are weary and burdened and I will give you rest.” Matthew 11:28</p>
+*“Come to me, all you who are weary and burdened and I will give you rest.” Matthew 11:28*
 
 ---

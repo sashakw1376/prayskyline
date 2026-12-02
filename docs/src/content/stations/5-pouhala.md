@@ -11,6 +11,6 @@ Waipahu is a community shaped by generations of local families, plantation-era h
 - Schools: Waipahu High School, Waipahu Intermediate
 - Churches: West Oahu Christian Church, Harbor Church West Oahu
 
-<p class="verse">“Let us not become weary in doing good, for at the proper time we will reap a harvest if we do not give up.” Galatians 6.9</p>
+*“Let us not become weary in doing good, for at the proper time we will reap a harvest if we do not give up.” Galatians 6.9*
 
 ---

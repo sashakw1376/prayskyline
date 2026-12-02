@@ -1,6 +1,5 @@
 ---
 import { getCollection, render } from 'astro:content';
-import '../styles/styles.css';
 import arrow from "../assets/arrow-dropdown.webp";
 import route_map from "../assets/route-map.png";
 import { Image } from 'astro:assets';
@@ -8,6 +7,7 @@ const intro = await getCollection('intro');
 intro.sort((a, b) => a.data.order - b.data.order);
 const stations = await getCollection('stations');
 stations.sort((a, b) => a.data.order - b.data.order);
+import '../styles/styles.css';
 ---
 
 <html lang="en">
@@ -38,7 +38,7 @@ stations.sort((a, b) => a.data.order - b.data.order);
 				</div>
 			</div>
     	</nav>
-		<Image src={route_map} width={1200} layout="constrained" alt="Skyline route map"/>
+		<Image src={route_map} layout="constrained" alt="Skyline route map" />
 		<main>
 		{intro.map(async (intr) => {
 		const { Content } = await render(intr);

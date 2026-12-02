@@ -12,6 +12,6 @@ The Makalapa area is closely connected to military service and the families and 
 - Help churches embrace military families and provide genuine friendship, support and community.
 - Schools: Makalapa Elementary, Pearl Harbor Elementary, Radford High School
 
-<p class="verse">“Whoever dwells in the shelter of the Most High will rest in the shadow of the Almighty. I will say of the Lord, 'He is my refuge and my fortress, my God, in whom I trust.'” Psalm 91:1-2</p>
+*“Whoever dwells in the shelter of the Most High will rest in the shadow of the Almighty. I will say of the LORD, 'He is my refuge and my fortress, my God, in whom I trust.'” Psalm 91:1-2*
 
 ---

@@ -3,7 +3,14 @@ title: About PraySkyline
 order: 1
 ---
 ## About PraySkyline
-Inspired by the faithfulness of the PrayYamanote ministry in Tokyo, we ride the Honolulu Skyline every week to seek God and to intercede on behalf of our island home lifting up leaders, churches, communities and more to our Lord and Savior Jesus Christ.  We believe in the saving power of the Gospel and pray for a revival in Hawaii.
+Inspired by the faithfulness of the [PrayYamanote](https://prayyamanote.com) ministry in Tokyo, we ride the Honolulu Skyline every week to seek God and to intercede on behalf of our island home lifting up leaders, churches, communities and more to our Lord and Savior Jesus Christ.  We believe in the saving power of the Gospel and pray for a revival in Hawaii.
+
+*“Sing to the LORD a new song, his praise from the ends of the earth,*
+*you who go down to the sea, and all that is in it, you islands, and all who live in them.*
+*Let the wilderness and its towns raise their voices; let the settlements where Kedar lives rejoice.*
+*Let the people of Sela sing for joy; let them shout from the mountaintops.*
+*Let them give glory to the Lord and proclaim his praise in the islands.” Isaiah 42.10-12*
+
 
 ## Some Themes to Pray About:
 

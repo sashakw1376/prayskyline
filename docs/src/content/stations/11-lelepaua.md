@@ -11,6 +11,6 @@ The airport is a gateway to Hawaiʻi, welcoming visitors, reconnecting families,
 - Workers to be filled with patience, kindness, & compassion, even during stressful moments.
 - May visitors experience the spirit of aloha through the people they meet. As they take in the beauty of our island home, may they be drawn to the Creator.
 
-<p class="verse">“Do not forget to show hospitality to strangers, for by so doing some people have shown hospitality to angels without knowing it.” Hebrews 13:2</p>
+*“Do not forget to show hospitality to strangers, for by so doing some people have shown hospitality to angels without knowing it.” Hebrews 13:2*
 
 ---

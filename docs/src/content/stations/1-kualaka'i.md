@@ -14,6 +14,6 @@ starting a new chapter.
 - Ka Makana Ali’i and other local businesses — pray for employees, business owners and families experiencing financial hardship
 - Churches: Pearlside Kapolei, Makakilo Bible Church
 
-<p class="verse">"Unless the LORD builds the house, the builders labor in vain. Unless the LORD watches over the city, the guards stand watch in vain." Psalm 127:1</p>
+*“Unless the LORD builds the house, the builders labor in vain. Unless the LORD watches over the city, the guards stand watch in vain.” Psalm 127:1*
 
 ---

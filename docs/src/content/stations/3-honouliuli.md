@@ -12,6 +12,6 @@ are making friends, and neighbors are building community together. Near these ne
 - A plentiful agricultural and spiritual harvest.
 - Churches: Aloha Nani and Pearlside Kapolei
 
-<p class="verse">“Bear with each other and forgive one another if any of you has a grievance against someone. Forgive as the Lord forgave you. And over all these virtues put on love, which binds them all together in perfect unity.” Colossians 3:13-14</p>
+*“Bear with each other and forgive one another if any of you has a grievance against someone. Forgive as the Lord forgave you. And over all these virtues put on love, which binds them all together in perfect unity.” Colossians 3:13-14*
 
 ---

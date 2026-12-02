@@ -13,6 +13,6 @@ Pearl Highlands is a busy gathering and shopping area serving Pearl City and sur
 - Ministry opportunities to the Buddhist monks at Wat Thai.
 - Schools: Pearl City High School, Highlands Intermediate, Lehua Elementary, and Pearl City Elementary.  
 
-<p class="verse">“The Lord will watch over your coming and going both now and forevermore.” Psalm 121:8</p>
+*“The LORD will watch over your coming and going both now and forevermore.” Psalm 121:8*
 
 ---

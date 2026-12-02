@@ -11,7 +11,6 @@ A 300-stall park-and-ride lot next to the station fills up every weekday, with m
 - International students to be welcomed into a loving community and encounter Jesus. 
 - Schools: Kapolei Elementary, Kapolei Middle School, Kapolei High School 
 
-<p class="verse">"Trust in the Lord with all your heart and lean not on your own understanding; in all your
-ways submit to Him, and He will make your paths straight." Proverbs 3:5-6</p>
+*“Trust in the LORD with all your heart and lean not on your own understanding; in all your ways submit to Him, and He will make your paths straight.” Proverbs 3:5-6*
 
 ---
