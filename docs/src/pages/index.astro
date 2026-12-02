@@ -1,18 +1,18 @@
 ---
 import { getCollection, render } from 'astro:content';
-import '../styles/styles.css';
 import arrow from "../assets/arrow-dropdown.webp";
+import route_map from "../assets/route-map.png";
+import { Image } from 'astro:assets';
 const intro = await getCollection('intro');
 intro.sort((a, b) => a.data.order - b.data.order);
 const stations = await getCollection('stations');
 stations.sort((a, b) => a.data.order - b.data.order);
+import '../styles/styles.css';
 ---
 
 <html lang="en">
 	<head>
 		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<title>PraySkyline</title>
 	</head>
@@ -37,9 +37,8 @@ stations.sort((a, b) => a.data.order - b.data.order);
 					<a href="#station-13">13 Kahauiki</a>
 				</div>
 			</div>
-      		<!-- Navbar will go here -->
     	</nav>
-		<h1>PraySkyline</h1>
+		<Image src={route_map} layout="constrained" alt="Skyline route map" />
 		<main>
 		{intro.map(async (intr) => {
 		const { Content } = await render(intr);

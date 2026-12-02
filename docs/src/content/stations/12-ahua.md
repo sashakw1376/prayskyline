@@ -12,6 +12,6 @@ The Lagoon Drive and Māpunapuna area is home to many businesses, workplaces, an
 - Give Your people compassion and wisdom to respond to practical needs while pointing people toward the hope found in Jesus.
 - Schools: Aliamanu Elementary, Nimitz Elementary, Moanalua High School
 
-<p class="verse">“Come to me, all you who are weary and burdened and I will give you rest.” Matthew 11:28</p>
+*“Come to me, all you who are weary and burdened and I will give you rest.” Matthew 11.28*
 
 ---
