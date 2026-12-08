@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
-import arrow from "../assets/arrow-dropdown.webp";
+import StationsDropdown from '../components/StationsDropdown.jsx';
+import arrow from "../assets/arrow.png";
 import route_map from "../assets/route-map.png";
 import { Image } from 'astro:assets';
 const intro = await getCollection('intro');
@@ -18,25 +19,7 @@ import '../styles/styles.css';
 	</head>
 	<body>
 		<nav class="navbar">
-			<!-- Dropdown https://getbootstrap.com/docs/5.0/components/dropdowns/ -->
-			<div class="dropdown">
-				<button class="dropdown-button">Stations <img src={arrow.src} width="25" height="25" alt="dropdown menu arrow"></button>
-				<div class="dropdown-content">
-					<a href="#station-1">1 Kualakaʻi</a>
-					<a href="#station-2">2 Keoneʻae</a>
-					<a href="#station-3">3 Honouliuli</a>
-					<a href="#station-4">4 Hō‘ae‘ae</a>
-					<a href="#station-5">5 Pouhala</a>
-					<a href="#station-6">6 Hālaulani</a>
-					<a href="#station-7">7 Waiawa</a>
-					<a href="#station-8">8 Kalauao</a>
-					<a href="#station-9">9 Hālawa</a>
-					<a href="#station-10">10 Makalapa</a>
-					<a href="#station-11">11 Lelepaua</a>
-					<a href="#station-12">12 Āhua</a>
-					<a href="#station-13">13 Kahauiki</a>
-				</div>
-			</div>
+			<StationsDropdown arrowSrc={arrow.src} client:load />
     	</nav>
 		<Image src={route_map} layout="constrained" alt="Skyline route map" />
 		<main>

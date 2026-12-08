@@ -9,7 +9,7 @@ html {
   font-size: 24px;
   font-family: "Shanti", Roboto, sans-serif;
   line-height: 1.5;
-  scroll-padding-top: 80px; /* Prevents headers from getting hidden behind the navbar */
+  scroll-padding-top: 90px; /* Prevents headers from getting hidden behind the navbar */
 }
 
 /* Style * in Markdown for Scripture */
@@ -38,13 +38,31 @@ img {
   background-color: white;
 }
 
-/* Dropdown Button https://www.w3schools.com/howto/howto_css_dropdown.asp */
+/* Dropdown Button https://www.w3schools.com/howto/howto_css_dropdown.asp, Google AI */
 .dropdown-button {
   background-color: #04AA6D;
   color: white;
+  display: inline-flex; /* Makes "Stations" and the arrow sit neatly on a vertical centerline */
+  align-items: center;
+  gap: 0.4rem; /* Add clean spacing between "Stations" and the arrow */
   padding: 20px;
   font-size: 32px;
   border: none;
+  cursor: pointer;
+}
+
+.dropdown-button:hover, .dropdown-button[aria-expanded="true"] {
+  background-color: #3E8E41;
+}
+
+/* Styling for the arrow by Google AI */
+.dropdown-button img {
+  display: block; /* Prevents extra baseline spacing below the image */
+  transition: transform 0.2s ease;
+}
+
+.dropdown-button[aria-expanded="true"] img {
+  transform: rotate(90deg);
 }
 
 /* The container <div> - needed to position the dropdown content */
@@ -55,12 +73,18 @@ img {
 
 /* Dropdown Content (Hidden by Default) */
 .dropdown-content {
-  display: none;
+  display: block;
   position: absolute;
+  top: 100%;
+  left: 0%;
   background-color: #f1f1f1;
-  min-width: 160px;
+  min-width: 190px;
+  /* Add scrolling to dropdown so the later links don't overflow off the page */
+  /* https://forum.squarespace.com/topic/233776-how-can-i-add-a-scroll-to-my-website-to-accommodate-my-long-dropdown-menu/ */
+  max-height: 70vh;
+  overflow-y: scroll;
   box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
-  z-index: 1;
+  z-index: 1001;
 }
 
 /* Links inside the dropdown */
@@ -73,9 +97,3 @@ img {
 
 /* Change color of dropdown links on hover */
 .dropdown-content a:hover {background-color: #ddd;}
-
-/* Show the dropdown menu on hover */
-.dropdown:hover .dropdown-content {display: block;}
-
-/* Change the background color of the dropdown button when the dropdown content is shown */
-.dropdown:hover .dropbtn {background-color: #3e8e41;}
