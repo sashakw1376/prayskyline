@@ -9,6 +9,7 @@ html {
   font-size: 24px;
   font-family: "Shanti", Roboto, sans-serif;
   line-height: 1.5;
+  scroll-padding-top: 80px; /* Prevents headers from getting hidden behind the navbar */
 }
 
 /* Style * in Markdown for Scripture */
