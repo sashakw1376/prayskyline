@@ -23,7 +23,7 @@ jobs:
         # Specify directory with package.json and package-lock.json
         run: npm --prefix ./docs ci
       - name: Run npm audit
-        run: npm audit --prefix ./docs --audit-level=high --json > npm-audit-report.json\
+        run: npm audit --prefix ./docs --audit-level=high --json > npm-audit-report.json 2>&1
       - name: Upload npm audit report
         # Run even if npm audit reports failure, but not cancelled
         # https://docs.github.com/en/actions/reference/workflows-and-actions/expressions#status-check-functions
@@ -31,7 +31,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: npm-audit-report
-          path: npm-audit-report.json
+          path: docs/npm-audit-report.json
           retention-days: 7
   
   # Scans for secrets using Gitleaks
