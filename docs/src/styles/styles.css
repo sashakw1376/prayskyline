@@ -41,7 +41,7 @@ img {
 /* Dropdown Button https://www.w3schools.com/howto/howto_css_dropdown.asp, Google AI */
 .dropdown-button {
   background-color: #04AA6D;
-  color: white;
+  color: #ffffff;
   display: inline-flex; /* Makes "Stations" and the arrow sit neatly on a vertical centerline */
   align-items: center;
   gap: 0.4rem; /* Add clean spacing between "Stations" and the arrow */
